@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador - Consultorio Dental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Panel de Administrador</h1>
+  </header>
+  
+ 
+  <section class="login">
+    <h2>Iniciar sesión</h2>
+    <form id="login-form">
+      <input type="text" id="usuario" placeholder="Usuario" required>
+      <input type="password" id="clave" placeholder="Contraseña" required>
+      <button type="submit">Entrar</button>
+    </form>
+    <p id="error" style="color:red; display:none;">Usuario o contraseña incorrectos</p>
+  </section>
+
+  <!-- Panel oculto -->
+  <section id="panel" style="display:none;">
+    <h2>Bienvenido, Administrador 👨‍⚕️</h2>
+    <div class="admin-options">
+      <button onclick="mostrar('citas')">📅 Ver Citas</button>
+      <button onclick="mostrar('mensajes')">📩 Ver Mensajes</button>
+      <button onclick="mostrar('servicios')">🦷 Editar Servicios</button>
+      <button onclick="cerrarSesion()">🚪 Cerrar Sesión</button>
+      <a href="index.html" class="btn-volver">🏠 Ir a Inicio</a>
+    </div>
+
+    <div id="citas" class="admin-section" style="display:none;">
+      <h3>Citas programadas</h3>
+      <ul id="lista-citas">
+        <li>Ejemplo: Juan Pérez - 10/10/2025 - Limpieza</li>
+      </ul>
+    </div>
+
+    <div id="mensajes" class="admin-section" style="display:none;">
+      <h3>Mensajes de pacientes</h3>
+      <p>Aquí aparecerán los mensajes enviados desde la web.</p>
+    </div>
+
+<div id="servicios" class="admin-section" style="display:none;">
+  <h3>Servicios disponibles</h3>
+  <ul id="lista-servicios">
+    <li>Ortodoncia – Corrección de dientes con brackets y alineadores. <button onclick="eliminarServicio(this)">🗑️</button></li>
+    <li>Limpieza Dental – Eliminación de sarro y placa. <button onclick="eliminarServicio(this)">🗑️</button></li>
+    <li>Blanqueamiento – Tratamiento para devolver el brillo. <button onclick="eliminarServicio(this)">🗑️</button></li>
+    <li>Rayos X – Placa dental para diagnóstico personalizado. <button onclick="eliminarServicio(this)">🗑️</button></li>
+    <li>protesis - para aquellos que necesiten una nueva sonrisa. <button onclick="eliminarServicio(this)">🗑️</button></li>
+  </ul>
+
+  <!-- Botón para agregar un nuevo servicio -->
+  <button onclick="agregarServicio()"> Agregar Servicio</button>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

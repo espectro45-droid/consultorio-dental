@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ====== HEADER ====== */
+header {
+  background: #2a9d8f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  flex-wrap: wrap; /* Permite que baje el menú en pantallas pequeñas */
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  width: 50px;
+  margin-right: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* ====== HERO ====== */
+.hero {
+  background: url('img/consultorio.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.btn {
+  background: #e76f51;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 20px;
+  display: inline-block;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f4a261;
+}
+
+/* ====== SECCIONES ====== */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.servicios-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ====== FORMULARIO ====== */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea, form button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+form button {
+  background: #2a9d8f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #21867a;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #264653;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .hero {
+    padding: 60px 15px;
+    font-size: 14px;
+  }
+
+  .card {
+    width: 100%; /* Las tarjetas ocupan todo el ancho */
+  }
+
+  form {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 18px;
+  }
+
+  .hero h2 {
+    font-size: 22px;
+  }
+
+  .btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  footer {
+    font-size: 12px;
+  }
+}
+.login {
+  max-width: 300px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.login input, .login button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.admin-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.admin-options button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #2a9d8f;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-options button:hover {
+  background: #21867a;
+}
+.btn-admin {
+  display: inline-block;
+  margin-top: 10px;
+  background: #264653;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-admin:hover {
+  background: #1d3557;
+}
+.btn-volver {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #e76f51;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-volver:hover {
+  background: #f4a261;
+}
